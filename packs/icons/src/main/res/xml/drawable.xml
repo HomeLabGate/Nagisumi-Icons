@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <category title="Nagisumi suite"/>
+    <item drawable="ink_launcher"/>
+    <item drawable="ink_feed"/>
+    <item drawable="ink_files"/>
+    <item drawable="ink_gallery"/>
+    <item drawable="ink_music"/>
+    <item drawable="ink_nearby"/>
+    <item drawable="ink_notes"/>
+    <item drawable="ink_office"/>
+    <item drawable="ink_player"/>
+    <item drawable="ink_nagikura"/>
+    <item drawable="ink_kakehashi"/>
+    <item drawable="ink_scrollback"/>
+    <item drawable="ink_voice"/>
+    <item drawable="ink_packs"/>
+    <item drawable="ink_wallpapers"/>
+    <item drawable="ink_web"/>
+    <item drawable="ink_downloads"/>
+    <category title="System apps"/>
+    <item drawable="icon_phone"/>
+    <item drawable="icon_messages"/>
+    <item drawable="icon_camera"/>
+    <item drawable="icon_clock"/>
+    <item drawable="icon_calculator"/>
+    <item drawable="icon_calendar"/>
+    <item drawable="icon_maps"/>
+    <item drawable="icon_browser"/>
+    <item drawable="ink_settings"/>
+    <item drawable="icon_contacts"/>
+    <item drawable="icon_mail"/>
+    <item drawable="icon_photos"/>
+</resources>
