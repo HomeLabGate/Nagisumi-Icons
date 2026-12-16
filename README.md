@@ -1,8 +1,8 @@
 # Nagisumi Icons
 
 Standalone Android source for the Nagisumi icons pack. Extracted without private assets,
-signing material, or Git history from [Nagisumi v0.1.0](https://github.com/HomeLabGate/Nagisumi/tree/7c51e3a584a66e52fb923a4c65fcfa292093ea0f).
-The app sources and published resources match that commit byte-for-byte.
+signing material, or Git history from [Nagisumi v0.1.0](https://github.com/HomeLabGate/Nagisumi/tree/v0.1.0).
+This checkout now carries the v0.1.3 suite source. `SOURCE_COMMIT` identifies the synchronized revision.
 
 The Ink pack exposes its ADW and Nova theme discovery actions and maps the supported app components through `res/xml/appfilter.xml`. Treat those discovery actions and mappings as compatibility contracts.
 
@@ -17,7 +17,7 @@ Use JDK 21 and Android SDK Platform 37.2. With the Android SDK installed and con
 
 The upstream test task may have no tests for a given pack. Debug builds use package
 `app.nagisumi.icons.debug`; production uses `app.nagisumi.icons` with the original
-version baseline (`0.1.0`, code `10`). The second command builds an **unsigned** release
+suite version (`0.1.3`, code `13`). The second command builds an **unsigned** release
 unless the owner has configured the existing suite release key locally. See
 [releasing](docs/RELEASING.md) before distributing anything.
 
